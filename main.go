@@ -1,10 +1,7 @@
 package main
 
 import (
-	//"AOC/solutions2022"
-	//"AOC/solutions2023"
-
-	"AOC/solutions2025"
+	"AOC/solutions2026"
 	"bufio"
 	"fmt"
 	"os"
@@ -12,7 +9,7 @@ import (
 )
 
 func main() {
-	file, err := os.Open("/home/cameron/Documents/AdventOfCode/input/day12.txt")
+	file, err := os.Open("/Users/cbedard/Documents/AoCInput/day1.txt")
 	if err != nil {
 		fmt.Println("Error opening file:", err)
 		return
@@ -27,6 +24,6 @@ func main() {
 	}
 
 	start := time.Now()
-	solutions2025.Day12Part1(lines)
+	solutions2026.Day1Part1(lines)
 	fmt.Println("Wall time:", time.Since(start))
 }
