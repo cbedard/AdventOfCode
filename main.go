@@ -9,7 +9,7 @@ import (
 )
 
 func main() {
-	file, err := os.Open("/Users/cbedard/Documents/AoCInput/day3.txt")
+	file, err := os.Open("/home/cameron/Documents/AdventOfCode/input/day4.txt")
 	if err != nil {
 		fmt.Println("Error opening file:", err)
 		return
@@ -24,6 +24,6 @@ func main() {
 	}
 
 	start := time.Now()
-	solutions2026.Day3Part2(lines)
+	solutions2026.Day4Part2(lines)
 	fmt.Println("Wall time:", time.Since(start))
 }
